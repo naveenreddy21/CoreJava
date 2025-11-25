@@ -30,5 +30,10 @@ public class Address {
                 .concat(state).concat(", ").concat(String.valueOf(pincode));
     }
 
+    public void m1(){
+        System.out.println("m1");
+    }
+
+
 }
 
